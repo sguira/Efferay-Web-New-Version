@@ -41,10 +41,10 @@ _flutter.buildConfig = {"engineRevision":"5a2a6a42cce67f965cf540fcecf616faca624a
 (function () {
   var etape = window.efereEtape || function () {};
 
+  // Pas de serviceWorkerSettings : le service worker de Flutter ne met plus
+  // rien en cache. Celui d'Efere (sw_efere.js, mode hors ligne) est
+  // enregistré par index.html.
   _flutter.loader.load({
-    serviceWorkerSettings: {
-      serviceWorkerVersion: "1796098408" /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */,
-    },
     onEntrypointLoaded: async function (engineInitializer) {
       etape("Démarrage de l'application…");
       var appRunner = await engineInitializer.initializeEngine();
