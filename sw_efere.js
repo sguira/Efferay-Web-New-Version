@@ -11,8 +11,10 @@
  * - Fichiers de l'app : copie d'abord, réseau sinon (et mise en copie).
  * - Polices Google : copie gardée dès la première utilisation.
  * - Appels au serveur (API) : jamais interceptés.
+ * - efere_version.json (numéro de la version en ligne) : jamais en copie,
+ *   pour que l'application détecte une mise à jour.
  */
-const VERSION = '__EFERE_VERSION__';
+const VERSION = 'fbeb87ebf552';
 const CACHE_APP = 'efere-app';
 const CACHE_TEMP = 'efere-app-temp';
 const CACHE_POLICES = 'efere-polices';
@@ -87,6 +89,9 @@ self.addEventListener('fetch', (event) => {
   }
   // Autres domaines (API Efere, Supabase…) : jamais touchés.
   if (adresse.origin !== self.location.origin) return;
+
+  // Numéro de la version en ligne : toujours le réseau.
+  if (adresse.pathname.endsWith('/efere_version.json')) return;
 
   // Pages : réseau d'abord, index.html en copie sans réseau.
   if (requete.mode === 'navigate') {
