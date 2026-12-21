@@ -14,7 +14,7 @@
  * - efere_version.json (numéro de la version en ligne) : jamais en copie,
  *   pour que l'application détecte une mise à jour.
  */
-const VERSION = 'fbeb87ebf552';
+const VERSION = 'efeaf04e991e';
 const CACHE_APP = 'efere-app';
 const CACHE_TEMP = 'efere-app-temp';
 const CACHE_POLICES = 'efere-polices';
