@@ -3,7 +3,7 @@
     "short_name": "EFERE",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0D4A35",
+    "background_color": "#FFFFFF",
     "theme_color": "#0D4A35",
     "description": "EFERE — Gestion clients, ventes, stock et pilotage d'entreprise.",
     "orientation": "portrait-primary",
