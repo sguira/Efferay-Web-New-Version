@@ -19,16 +19,26 @@
   <meta charset="UTF-8">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="EFERE — Gestion clients, ventes, stock et pilotage d'entreprise.">
+  <meta name="description" content="Efere — Gestion clients, ventes, stock et pilotage d'entreprise.">
 
   <!-- iOS meta tags & icons -->
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <meta name="apple-mobile-web-app-title" content="EFERE">
-  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="Efere">
+  <meta name="application-name" content="Efere">
+  <meta name="theme-color" content="#0D4A35">
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/efere-apple-touch-180.png">
 
-  <!-- Favicon -->
-  <link rel="icon" type="image/png" href="favicon.png"/>
+  <!--
+    Logo Efere. Ces fichiers vivent dans web/ et sont copiés tels quels par
+    `flutter build web` : rien à remplacer après le build. Les noms portent
+    « efere- » : un nom nouveau oblige navigateurs et apps installées à
+    recharger l'icône (les anciennes étaient gardées 30 jours en cache).
+    flutter_launcher_icons ne touche plus au web (voir pubspec.yaml).
+  -->
+  <link rel="icon" type="image/svg+xml" href="efere-favicon.svg">
+  <link rel="icon" type="image/png" sizes="64x64" href="efere-favicon-64.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="efere-favicon-32.png">
 
   <title>Efere</title>
   <link rel="manifest" href="manifest.json">
@@ -76,7 +86,7 @@
 </head>
 <body>
   <div id="efere-chargement" role="status" aria-live="polite">
-    <img src="logo_efere.png" alt="">
+    <img src="efere-symbole.png" alt="">
     <div class="nom">Efere</div>
     <div class="barre"><i></i></div>
     <div class="etape" id="efere-etape">Chargement de l'application…</div>
